@@ -28,12 +28,15 @@ Changes to This Privacy Policy
 
 This privacy policy may be updated when necessary. Any changes will be published on this page.
 
-Contact Us
 
-For questions or concerns regarding this privacy policy, please contact:
+Customer Support & Contact Us
+
+For technical support, questions, feedback, bug reports, or privacy concerns regarding Domino Score Pro, please contact:
 
 Dennis Martinez
 
 Email: dennismartinez2400@gmail.com
+
+Please include your device model and a brief description of the issue when requesting technical support.
 
 © 2026 Domino Score Pro. All rights reserved.
